@@ -1,0 +1,30 @@
+name = "feedback-insights-platform"
+main = "src/index.js"
+compatibility_date = "2024-01-29"
+
+# D1 Database Binding
+[[d1_databases]]
+binding = "DB"
+database_name = "feedback-insights-db"
+database_id = "YOUR_DATABASE_ID_HERE"  # Replace with: wrangler d1 create feedback-insights-db
+
+# KV Namespace for Caching
+[[kv_namespaces]]
+binding = "CACHE"
+id = "YOUR_KV_ID_HERE"  # Replace with: wrangler kv:namespace create CACHE
+
+# Workers AI Binding
+[ai]
+binding = "AI"
+
+# CORS Configuration
+[vars]
+ALLOWED_ORIGINS = "*"
+
+# Build Configuration
+[build]
+command = ""
+
+# Development Configuration
+[dev]
+port = 8787

@@ -1,0 +1,31 @@
+{
+  "name": "feedback-insights-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Multi-Channel Feedback Aggregation & Analysis Platform",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "d1:create": "wrangler d1 create feedback-insights-db",
+    "d1:migrate": "wrangler d1 migrations apply feedback-insights-db",
+    "d1:migrate:local": "wrangler d1 migrations apply feedback-insights-db --local",
+    "kv:create": "wrangler kv:namespace create CACHE",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "feedback",
+    "analytics",
+    "ai",
+    "sentiment-analysis"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.22.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
